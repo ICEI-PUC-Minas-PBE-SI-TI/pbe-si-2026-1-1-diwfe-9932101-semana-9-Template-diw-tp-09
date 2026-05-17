@@ -4,13 +4,21 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome:Adriano de Jesus Alves
+- Matrícula:906517
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
 
+![Print da tela](./public/cards.jpeg.png)
+
 <<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+![Print da tela](./public/detalhes.jpeg.jpeg)
+
 
 <<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+![Print da tela](./public/telaconsole.jpeg.jpeg)
+
+
+
