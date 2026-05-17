@@ -4,13 +4,19 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Pedro Henrique Santos de Jesus
+- Matrícula: 1529847
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+## CARDS DE PRODUTOS
 
-<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+![Produtos](public/images/produtos.png)
 
-<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+## DETALHE DO PRODUTO
+
+![Detalhes](public/images/detalhes.png)
+
+## CONSOLE
+
+![Console](public/images/console.png)
